@@ -1,0 +1,14 @@
+# Casa das Tortas
+
+> Confeitaria especializada em tortas doces e salgadas no Centro de Serrinha, Bahia, Brasil, desde 2009. Também vende doces, bolos, pãezinhos e salgados, e aceita encomendas de tortas inteiras.
+
+- Endereço: R. Dois de Julho, 276, Centro, Serrinha-BA, 48700-000
+- WhatsApp: +55 75 99237-8382 (pedidos e encomendas)
+- Instagram: https://www.instagram.com/casadastortas_/
+- Horário: segunda a sexta 8h30–18h; sábado 9h–17h; domingo fechado
+- Google Maps: https://www.google.com/maps?cid=1302200983574809755
+
+## Páginas
+
+- [Página inicial](https://casadastortas.github.io/): links, horário e localização
+- [Cardápio](https://casadastortas.github.io/#cardapio): categorias e pedidos pelo WhatsApp
